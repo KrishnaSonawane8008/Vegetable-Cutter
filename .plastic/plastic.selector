@@ -1,0 +1,4 @@
+repository "MainProjTemp/MainProjTemp@13469828910882@cloud"
+  path "/"
+    br "/main"
+    co "/main"
